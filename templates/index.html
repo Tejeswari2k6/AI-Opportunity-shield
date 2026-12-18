@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Opportunity Shield — AI for Bharat</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="brand"><span class="mark">✦</span> OPPORTUNITY<span class="blue">SHIELD</span></div><div class="topright">AI FOR BHARAT <span>•</span> TELUGU + ENGLISH</div></header>
+<main><section class="hero"><div class="eyebrow">FRESHER SAFETY INTELLIGENCE</div><h1>Verify before<br><em>you trust.</em></h1><p>AI-powered screening for job offers, internships and work-from-home opportunities. Understand the warning signs before you pay, click or share.</p><div class="pills"><span>✦ Generative AI</span><span>▦ RAG knowledge</span><span>◎ Agent workflow</span><span>అ తెలుగు</span></div></section>
+<section class="workspace"><div class="sectionhead"><div><small>01 / OPPORTUNITY INPUT</small><h2>What did the recruiter send you?</h2><p>Paste a message, job description, offer text or links.</p></div><span class="tag">PRIVATE LOCAL DEMO</span></div>
+<div class="langrow"><span>Output language</span><select id="language"><option value="auto">Auto-detect</option><option value="en">English</option><option value="te">తెలుగు (Telugu)</option></select><button id="mic" class="ghost" type="button">🎙 Voice input</button></div>
+<textarea id="message" placeholder="Example: Congratulations! You are selected for a work-from-home internship. Pay ₹999 registration fee to confirm your position. Click https://bit.ly/example ..."></textarea>
+<div class="actions"><button id="analyze" class="primary">Analyze opportunity <b>→</b></button><button id="sampleHigh" class="secondary">Load scam example</button><button id="sampleLow" class="secondary">Load normal example</button></div>
+<div class="privacy">🔒 Your pasted text is processed by this local app. If you configure Gemini, the text/evidence is sent to Google's API for explanation. Avoid submitting IDs, passwords or banking information.</div></section>
+<section id="results" class="workspace hidden"><div class="sectionhead"><div><small>02 / AGENT ASSESSMENT</small><h2>Opportunity intelligence report</h2><p>Every warning is linked to visible evidence.</p></div><span class="tag" id="modelTag">ANALYSIS</span></div>
+<div class="verdict" id="verdict"><div class="score"><strong id="score">0</strong><small>HEURISTIC SCORE / 100</small></div><div><label id="level">LOW RISK</label><h3 id="verdictTitle">Review the evidence</h3><p id="disclaimer"></p></div></div>
+<div class="block"><h3>AI explanation <button id="speak" class="ghost" type="button">🔊 Read aloud</button></h3><pre id="explanation"></pre></div>
+<div class="block"><h3>Detected warning signs <small id="findingCount"></small></h3><div id="findings"></div></div>
+<div class="block"><h3>Link verification</h3><div id="urls"></div></div>
+<div class="block"><h3>RAG knowledge retrieved</h3><div id="knowledge"></div></div>
+<div class="block"><h3>Agent activity</h3><div id="agents"></div></div>
+<div class="block checklist"><h3>Before you apply</h3><div id="checks"></div></div>
+</section>
+<section class="bottom"><div><small>BUILT FOR INDIA'S NEXT-GEN WORKFORCE</small><h2>Pause. Verify. Then apply.</h2><p>AI Opportunity Shield is a decision-support prototype, not a fraud authority.</p></div><div class="footerlinks"><a href="https://cybercrime.gov.in/" target="_blank" rel="noreferrer">National Cyber Crime Portal ↗</a><a href="https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf" target="_blank" rel="noreferrer">RBI Be(A)ware guide ↗</a></div></section>
+<footer>AI Opportunity Shield · College Hackathon Prototype · AI for Bharat</footer></main>
+<script src="/static/app.js"></script></body></html>

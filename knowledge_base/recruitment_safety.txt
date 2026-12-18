@@ -1,0 +1,9 @@
+Recruitment safety checklist:
+1. Confirm company identity and recruiter contact details independently.
+2. Visit the company's official website by typing its known address yourself.
+3. Check whether the recruiter email domain matches the company's official domain.
+4. Be suspicious of requests for registration, interview, security, laptop or training fees.
+5. Never share OTP, password, PIN, CVV or remote access.
+6. Read role responsibilities, salary, location, contract and selection steps.
+7. A link that uses HTTPS is not automatically trustworthy. A URL reputation result with no match does not prove safety.
+8. A risk score is a screening signal, not a final fraud determination.
