@@ -95,3 +95,12 @@ Configured text indicators add fixed points; URL reputation can add a bounded ri
 - `.env.example` — optional API configuration.
 - `SUBMISSION_REPORT.md` — hackathon report.
 - `DEMO_SCRIPT.md` — judge presentation script.
+- ## R2 — Machine Learning Scam Detection
+
+- Dataset: indian_job_scam_dataset.csv
+- Algorithm: TF-IDF + Logistic Regression
+- Training script: data set/ml/train_model.py
+- Saved model: data set/ml/scam_model.joblib
+- Preliminary test accuracy: 83% (6 test samples)
+
+Note: This is an initial prototype result based on a small illustrative dataset. It does not represent real-world detection accuracy.
